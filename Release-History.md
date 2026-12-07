@@ -3,6 +3,8 @@
 Full notes and downloads for each version are on the
 [Releases](https://github.com/NeoMod/BBRFIDManager/releases) page.
 
+- **v0.7.3**: Help moved to this wiki; shorter update notice; the Library panel no longer shows the
+  service address; anonymous active-user count you can turn off.
 - **v0.7.2**: Shows a warning when the same tag data is filed under more than one color.
 - **v0.7.1**: Graphite theme: calmer dark and light themes, search and filters on one row, compact
   Library status and Untested marks.

@@ -40,6 +40,10 @@ itself.
 
 - **Dismiss** hides the banner for that version.
 - **Check for new releases** (below the theme selector) turns the check off.
+- **Count me as an active user** (below it, from v0.7.3) turns off the anonymous daily count; see
+  [Network and privacy](Network-and-Privacy).
+
+![Update notice at the top of the window](https://raw.githubusercontent.com/NeoMod/BBRFIDManager/main/images/01-library.png)
 
 ### Why staying up to date matters
 

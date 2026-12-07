@@ -31,6 +31,8 @@ Type in the **search** box to find any material, color, UID or note across the w
 pick a result to jump straight to it. The filters next to it narrow the tiles by compatibility
 result, whether you have written the source before, and spool weight.
 
+![Library search](https://raw.githubusercontent.com/NeoMod/BBRFIDManager/main/images/06-search.png)
+
 ### Favourites
 
 Use the **☆** next to Material, or **Add to favourites** next to Color, to star what you use most.
