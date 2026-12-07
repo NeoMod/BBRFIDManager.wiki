@@ -1,0 +1,1 @@
+BBRFID Manager is independent of Bambu Lab · [PolyForm Noncommercial 1.0.0](https://github.com/NeoMod/BBRFIDManager/blob/main/LICENSE) · [Report an issue](https://github.com/NeoMod/BBRFIDManager/issues/new/choose)
